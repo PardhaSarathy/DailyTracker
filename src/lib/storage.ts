@@ -2,7 +2,7 @@
  * Storage Layer - Hybrid Implementation (Supabase + Local Fallback)
  */
 
-import type { HabitTemplate, DailyLog, AppState, HabitEntry, User } from '@/types';
+import type { HabitTemplate, DailyLog, AppState, User } from '@/types';
 import { supabase, isConfigured } from './supa';
 import { getDefaultHabitTemplates } from '@/data/defaultHabits';
 
