@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* 
+     * Original Light Palette (Restored)
+     * Clean, minimal, sage green accents
+     */
+    --background: 0 0% 96%;
+    /* #f5f5f5 */
+    --foreground: 0 0% 17%;
+    /* #2c2c2c */
+
+    --card: 0 0% 100%;
+    /* #ffffff */
+    --card-foreground: 0 0% 17%;
+    /* #2c2c2c */
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 17%;
+
+    --primary: 106 14% 60%;
+    /* #8da48a (Sage Green) */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 102 18% 93%;
+    /* #e8f0e7 (Light Sage) */
+    --secondary-foreground: 106 14% 40%;
+
+    --muted: 0 0% 90%;
+    --muted-foreground: 0 0% 60%;
+
+    --accent: 102 18% 93%;
+    --accent-foreground: 106 14% 40%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 0 0% 90%;
+    --input: 0 0% 90%;
+    --ring: 106 14% 60%;
+
+    --radius: 0.5rem;
+  }
+
+  /* Force Dark Mode defaults */
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
